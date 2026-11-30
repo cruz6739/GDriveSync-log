@@ -1466,3 +1466,4 @@
 2026-11-30 12:05:26 [INFO] [NAS讀取] 智慧預警KPI_20261130.pptx (NAS勝)
 2026-11-30 12:05:34 [INFO] [Drive新增] 智慧預警KPI_20261130.pptx
 2026-11-30 12:05:34 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-11-30 12:05:47 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
