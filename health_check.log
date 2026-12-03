@@ -18,3 +18,9 @@
 2026-12-03 19:15:44 [INFO]   [OK]  SYNGBOT Admin Server (Port 5600)
 2026-12-03 19:15:44 [INFO]   [OK]  SYNGBOT Ngrok 外網隧道
 2026-12-03 19:16:25 [INFO]   [OK]  EFplant-Cloudflare 更新服務 (main.py/工作排程器)
+2026-12-03 19:16:42 [WARNING]   [巡檢] EFplant-Cloudflare 管理週報排程 偵測到異常 (嘗試 1/3): 任務 'EFplant Weekly FMCS Report' 查詢異常：Command '['powershell', '-NoProfile', '-Command', "\n$task = Get-ScheduledTask -TaskPath '\\' -TaskName 'EFplant Weekly FMCS Report' -ErrorAction SilentlyContinue\nif (-not $task) { exit 3 }\n$info = Get-ScheduledTaskInfo -TaskPath '\\' -TaskName 'EFplant Weekly FMCS Report' -ErrorAction SilentlyContinue\n$action = @($task.Actions)[0]\n[pscustomobject]@{\n    State = [string]$task.State\n    Execute = [string]$action.Execute\n    Arguments = [string]$action.Arguments\n    WorkingDirectory = [string]$action.WorkingDirectory\n    LastTaskResult = if ($info) { [int64]$info.LastTaskResult } else { $null }\n    LastRunTime = if ($info -and $info.LastRunTime) { $info.LastRunTime.ToString('o') } else { $null }\n} | ConvertTo-Json -Compress\n"]' timed out after 15 seconds
+2026-12-03 19:17:01 [INFO]   [OK]  EFplant-Cloudflare 管理週報排程
+2026-12-03 19:17:03 [INFO]   [OK]  GDriveSync 同步排程
+2026-12-03 19:17:03 [INFO] 所有服務均正常，本輪無異常，不啟動修復程序，亦不發送 Line 通知。
+2026-12-03 19:17:03 [INFO] 本輪巡檢完成：6/6 項正常，下次巡檢：20:17:03
+2026-12-03 19:17:03 [INFO] 
