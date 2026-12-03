@@ -1453,3 +1453,4 @@
 2026-12-03 13:35:04 [INFO] --- 開始增量同步 ---
 2026-12-03 13:35:30 [INFO] --- 增量同步完成，pageToken 已更新 ---
 2026-12-03 13:35:31 [WARNING] [GitHub] command failed, retry 1/1: fatal: unable to access 'https://github.com/cruz6739/GDriveSync-log/': Empty reply from server
+2026-12-03 13:35:43 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
