@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T13:56:10",
-  "state": "complete",
+  "updated_at": "2026-12-04T14:06:34",
+  "state": "core_sync_complete",
   "core_sync_ok": true,
-  "github_push_ok": true,
+  "github_push_ok": null,
   "detail": ""
 }
