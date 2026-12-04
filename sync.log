@@ -1,13 +1,3 @@
-2026-12-03 19:15:16 [INFO] ====== GDriveSync 啟動 ======
-2026-12-03 19:15:16 [INFO] 資料庫初始化完成
-2026-12-03 19:15:16 [INFO] file_cache is only supported with oauth2client<4.0.0
-2026-12-03 19:15:16 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
-2026-12-03 19:15:16 [INFO] --- 開始增量同步 ---
-2026-12-03 19:16:03 [INFO] --- 增量同步完成，pageToken 已更新 ---
-2026-12-03 19:16:29 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-03 19:16:58 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-03 19:16:58 [INFO] ====== GDriveSync 結束 ======
-
 2026-12-03 19:25:12 [INFO] ====== GDriveSync 啟動 ======
 2026-12-03 19:25:12 [INFO] 資料庫初始化完成
 2026-12-03 19:25:12 [INFO] file_cache is only supported with oauth2client<4.0.0
@@ -1495,3 +1485,12 @@
 2026-12-04 19:15:12 [INFO] --- 開始增量同步 ---
 2026-12-04 19:16:40 [INFO] --- 增量同步完成，pageToken 已更新 ---
 2026-12-04 19:16:53 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-04 19:17:07 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-04 19:17:07 [INFO] ====== GDriveSync 結束 ======
+
+2026-12-04 19:25:09 [INFO] ====== GDriveSync 啟動 ======
+2026-12-04 19:25:09 [INFO] 資料庫初始化完成
+2026-12-04 19:25:09 [INFO] file_cache is only supported with oauth2client<4.0.0
+2026-12-04 19:25:09 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
+2026-12-04 19:25:09 [INFO] --- 開始增量同步 ---
+2026-12-04 19:26:08 [INFO] --- 增量同步完成，pageToken 已更新 ---
