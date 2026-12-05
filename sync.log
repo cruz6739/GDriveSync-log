@@ -1464,3 +1464,4 @@
 2026-12-06 00:35:02 [INFO] --- 開始增量同步 ---
 2026-12-06 00:35:16 [INFO] --- 增量同步完成，pageToken 已更新 ---
 2026-12-06 00:36:05 [WARNING] [GitHub] command failed, retry 1/1: fatal: unable to access 'https://github.com/cruz6739/GDriveSync-log/': Recv failure: Connection was reset
+2026-12-06 00:36:17 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
