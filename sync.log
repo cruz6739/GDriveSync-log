@@ -1,16 +1,3 @@
-2026-12-04 14:45:07 [INFO] ====== GDriveSync 啟動 ======
-2026-12-04 14:45:07 [INFO] 資料庫初始化完成
-2026-12-04 14:45:08 [INFO] Token refresh 成功
-2026-12-04 14:45:08 [INFO] file_cache is only supported with oauth2client<4.0.0
-2026-12-04 14:45:08 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
-2026-12-04 14:45:08 [INFO] --- 開始增量同步 ---
-2026-12-04 14:45:53 [INFO] [下載更新] EFplant ALM Release.docx (Drive勝)
-2026-12-04 14:45:53 [INFO] [NAS寫入] EFplant ALM Release.docx
-2026-12-04 14:45:54 [INFO] --- 增量同步完成，pageToken 已更新 ---
-2026-12-04 14:46:09 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-04 14:46:19 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-04 14:46:19 [INFO] ====== GDriveSync 結束 ======
-
 2026-12-04 14:55:07 [INFO] ====== GDriveSync 啟動 ======
 2026-12-04 14:55:07 [INFO] 資料庫初始化完成
 2026-12-04 14:55:07 [INFO] file_cache is only supported with oauth2client<4.0.0
@@ -1472,3 +1459,12 @@
 2026-12-05 14:45:02 [INFO] --- 開始增量同步 ---
 2026-12-05 14:45:16 [INFO] --- 增量同步完成，pageToken 已更新 ---
 2026-12-05 14:45:20 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-05 14:45:24 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-05 14:45:24 [INFO] ====== GDriveSync 結束 ======
+
+2026-12-05 14:55:02 [INFO] ====== GDriveSync 啟動 ======
+2026-12-05 14:55:02 [INFO] 資料庫初始化完成
+2026-12-05 14:55:02 [INFO] file_cache is only supported with oauth2client<4.0.0
+2026-12-05 14:55:02 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
+2026-12-05 14:55:02 [INFO] --- 開始增量同步 ---
+2026-12-05 14:55:15 [INFO] --- 增量同步完成，pageToken 已更新 ---
