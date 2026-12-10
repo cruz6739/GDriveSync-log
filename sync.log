@@ -1481,3 +1481,4 @@
 2026-12-10 12:35:24 [INFO] [NAS讀取] 欣興王文明1141231-202512311095-HS-NM8311.pdf (NAS勝)
 2026-12-10 12:35:26 [INFO] [Drive新增] 欣興王文明1141231-202512311095-HS-NM8311.pdf
 2026-12-10 12:35:26 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-12-10 12:35:31 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
