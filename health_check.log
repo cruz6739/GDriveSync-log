@@ -206,3 +206,33 @@ To add an exception for this directory, call:
 2026-12-16 17:48:43 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
 2026-12-16 17:48:43 [INFO] [Healthy] 巡檢紀錄已即時推送至 GitHub。
 2026-12-16 17:48:43 [INFO] 下次巡檢將在 1 小時後自動啟動，休眠中...
+2026-12-16 18:48:43 [INFO] ============================================================
+2026-12-16 18:48:43 [INFO]   [巡檢] 開始健康巡檢  [2026-12-16 18:48:43]
+2026-12-16 18:48:43 [INFO] ============================================================
+2026-12-16 18:48:43 [INFO]   [OK]  SYNGBOT ALM_BOT (Port 5000)
+2026-12-16 18:48:43 [INFO]   [OK]  SYNGBOT Admin Server (Port 5600)
+2026-12-16 18:48:43 [INFO]   [OK]  SYNGBOT Ngrok 外網隧道
+2026-12-16 18:48:46 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (main.py/工作排程器) 偵測到異常 (嘗試 1/3): 任務 'EFplant Cloudflare AutoUpdate' 不存在
+2026-12-16 18:48:53 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (main.py/工作排程器) 偵測到異常 (嘗試 2/3): 任務 'EFplant Cloudflare AutoUpdate' 不存在
+2026-12-16 18:49:00 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (main.py/工作排程器) 偵測到異常 (嘗試 3/3): 任務 'EFplant Cloudflare AutoUpdate' 不存在
+2026-12-16 18:49:00 [INFO]   [!!]  EFplant-Cloudflare 更新服務 (main.py/工作排程器)
+2026-12-16 18:49:00 [WARNING]           +--> 確定異常！細節: 任務 'EFplant Cloudflare AutoUpdate' 不存在
+2026-12-16 18:49:02 [INFO]   [OK]  EFplant-Cloudflare 管理週報排程
+2026-12-16 18:49:02 [INFO]   [OK]  GDriveSync 同步排程
+2026-12-16 18:49:02 [INFO] 
+2026-12-16 18:49:02 [INFO]   [修復] 偵測到 1 項服務異常，開始自動修復流程...
+2026-12-16 18:49:02 [INFO] ────────────────────────────────────────────────────────────
+2026-12-16 18:49:02 [INFO]   [修復] 處理：EFplant-Cloudflare 更新服務 (main.py/工作排程器)
+2026-12-16 18:49:04 [WARNING]   [修復] ✗ 失敗：Cloudflare 既有排程無法校正：.Count), mutexHeld=$mutexHeld)." }
+    Write-Output "Cloudflare task started and verified from its registered action and port 47322 lock."
+} else {
+    Write-Output "Cloudflare task action and runtime verified from its registered action and port 47322 lock."
+}
+ : Existing Cloudflare task not found; duplicate task creation is forbidden.
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException
+2026-12-16 18:49:04 [INFO] ────────────────────────────────────────────────────────────
+2026-12-16 18:49:04 [INFO] 
+2026-12-16 18:49:05 [INFO] [LINE] 通知已成功發送。
+2026-12-16 18:49:05 [INFO] 本輪巡檢完成：5/6 項正常（自動修復：0 項），下次巡檢：19:49:05
+2026-12-16 18:49:05 [INFO] 
