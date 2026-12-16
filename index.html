@@ -492,13 +492,17 @@
 
         const ERROR_KEYWORDS = ['錯誤', 'error', '停止', '警告', 'warning'];
         const SAFE_KEYWORDS = ['腳本執行完成，錯誤代碼: 0', 'error code: 0'];
-        const logCache = {}; 
+        const REFRESH_INTERVAL_MS = 60 * 1000;
         
         let lastRefreshString = "尚未連線";
+        let activeLogDetailIndex = null;
 
         const init = () => {
             initNavigation();
-            scanAllLogs();
+            void scanAllLogs();
+            window.setInterval(() => {
+                if (document.visibilityState === 'visible') void scanAllLogs();
+            }, REFRESH_INTERVAL_MS);
         };
 
         if (document.readyState === 'loading') {
@@ -523,7 +527,7 @@
             
             const targetEl = document.getElementById('last-updated');
             targetEl.classList.remove('status-syncing');
-            targetEl.innerText = `[ 取得時間: ${lastRefreshString} | 欲獲取最新狀態請重新整理網頁 ]`;
+            targetEl.innerText = `[ 取得時間: ${lastRefreshString} | 每分鐘自動更新 ]`;
         }
 
         function setSyncingState() {
@@ -571,7 +575,9 @@
                         if (text.trim() === '404: Not Found' || text.trim().startsWith('<!DOCTYPE html>')) {
                             return `[ 系統警示 ] 檔案讀取失敗：${source.name}\n--------------------------------\n找不到該檔案，或伺服器回傳了網頁。請確認 GitHub Actions 是否已部署完成。`;
                         }
-                        return text || `[ 系統提示 ] ${source.name} 紀錄檔目前為空。`;
+                        return text.trim()
+                            ? text
+                            : `[ 系統警示 ] ${source.name} 巡檢日誌目前為空，沒有可顯示的 LineBOT 記錄；請檢查 LineBOT Health Watchdog 是否執行。`;
                     } else {
                         return `[ 系統警示 ] 檔案讀取失敗：${source.name} (HTTP ${response.status})`;
                     }
@@ -635,14 +641,11 @@
             const container = document.getElementById('dashboardContent');
 
             const reports = [];
-            for (const source of LOG_SOURCES) {
-                const cacheKey = source.url || source.fileId;
-                let text = logCache[cacheKey]; 
-                
-                if (!text) {
-                    text = await fetchLogContent(source);
-                    logCache[cacheKey] = text;
-                }
+            const currentTexts = [];
+            for (let index = 0; index < LOG_SOURCES.length; index++) {
+                const source = LOG_SOURCES[index];
+                const text = await fetchLogContent(source);
+                currentTexts[index] = text;
                 
                 const report = analyzeLog(text, source.name);
                 reports.push(report);
@@ -661,12 +664,19 @@
                 container.appendChild(div);
             });
 
+            if (activeLogDetailIndex !== null) {
+                const viewer = document.getElementById('rawLogView');
+                viewer.textContent = currentTexts[activeLogDetailIndex] || '';
+                viewer.scrollTop = viewer.scrollHeight;
+            }
+
             updateLastRefreshTime(); 
         }
 
         function showView(viewName) {
             document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
             if (viewName === 'dashboard') {
+                activeLogDetailIndex = null;
                 document.getElementById('btn-dashboard').classList.add('active');
                 document.getElementById('view-dashboard').style.display = 'block';
                 document.getElementById('view-detail').style.display = 'none';
@@ -675,6 +685,7 @@
         }
 
         async function showLogDetail(index) {
+            activeLogDetailIndex = index;
             const source = LOG_SOURCES[index];
             document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
             document.getElementById(`btn-log-${index}`).classList.add('active');
@@ -684,16 +695,8 @@
             document.getElementById('detailTitle').innerText = `>> 完整日誌：${source.name}`;
             
             const viewer = document.getElementById('rawLogView');
-
-            const cacheKey = source.url || source.fileId;
-            let text = logCache[cacheKey];
-            
-            if (!text || text.includes('[ 系統警示 ]')) {
-                viewer.innerHTML = '<span class="loading">讀取檔案中...</span>';
-                text = await fetchLogContent(source);
-                logCache[cacheKey] = text;
-            }
-
+            viewer.innerHTML = '<span class="loading">讀取檔案中...</span>';
+            const text = await fetchLogContent(source);
             viewer.textContent = text;
             viewer.scrollTop = viewer.scrollHeight; 
         }
