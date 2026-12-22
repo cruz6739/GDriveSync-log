@@ -1,35 +1,3 @@
-2026-12-21 11:17:50 [INFO] ============================================================
-2026-12-21 11:17:50 [INFO]   [巡檢] 開始健康巡檢  [2026-12-21 11:17:50]
-2026-12-21 11:17:50 [INFO] ============================================================
-2026-12-21 11:17:50 [INFO]   [OK]  SYNGBOT ALM_BOT (Port 5000)
-2026-12-21 11:17:50 [INFO]   [OK]  SYNGBOT Admin Server (Port 5600)
-2026-12-21 11:17:51 [INFO]   [OK]  SYNGBOT Ngrok 外網隧道
-2026-12-21 11:17:53 [INFO]   [OK]  EFplant-Cloudflare 更新服務 (EFplantCloudflareService)
-2026-12-21 11:17:55 [WARNING]   [巡檢] EFplant-Cloudflare 管理週報排程 偵測到異常 (嘗試 1/3): 排程狀態為 Disabled
-2026-12-21 11:18:01 [WARNING]   [巡檢] EFplant-Cloudflare 管理週報排程 偵測到異常 (嘗試 2/3): 排程狀態為 Disabled
-2026-12-21 11:18:07 [WARNING]   [巡檢] EFplant-Cloudflare 管理週報排程 偵測到異常 (嘗試 3/3): 排程狀態為 Disabled
-2026-12-21 11:18:07 [INFO]   [!!]  EFplant-Cloudflare 管理週報排程
-2026-12-21 11:18:07 [WARNING]           +--> 確定異常！細節: 排程狀態為 Disabled
-2026-12-21 11:18:07 [INFO]   [OK]  GDriveSync 同步排程
-2026-12-21 11:18:07 [INFO] 
-2026-12-21 11:18:07 [INFO]   [修復] 偵測到 1 項服務異常，開始自動修復流程...
-2026-12-21 11:18:07 [INFO] ────────────────────────────────────────────────────────────
-2026-12-21 11:18:07 [INFO]   [修復] 處理：EFplant-Cloudflare 管理週報排程
-2026-12-21 11:18:10 [WARNING]   [修復] ✗ 失敗：Set-ScheduledTask : �ϥΪ̦W�٩αK�X�����T�C
-��� �u��:4 �r��:1
-+ Set-ScheduledTask -TaskPath '\' -TaskName 'EFplant Weekly FMCS Report ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : AuthenticationError: (PS_ScheduledTask:Root/Microsoft/...S_ScheduledTask) [Set-Scheduled 
-   Task], CimException
-    + FullyQualifiedErrorId : HRESULT 0x8007052e,Set-ScheduledTask
-2026-12-21 11:18:10 [INFO] ────────────────────────────────────────────────────────────
-2026-12-21 11:18:10 [INFO] 
-2026-12-21 11:18:11 [INFO] [LINE] 通知已成功發送。
-2026-12-21 11:18:11 [INFO] 本輪巡檢完成：5/6 項正常（自動修復：0 項），下次巡檢：12:18:11
-2026-12-21 11:18:11 [INFO] 
-2026-12-21 11:18:15 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-21 11:18:15 [INFO] [Healthy] 巡檢紀錄已即時推送至 GitHub。
-2026-12-21 11:18:15 [INFO] 下次巡檢將在 1 小時後自動啟動，休眠中...
 2026-12-21 11:40:03 [INFO] [修復] SYNGBOT Ngrok：嘗試 sc restart SYNGBOT_Ngrok ...
 2026-12-21 11:40:03 [WARNING] [修復] SYNGBOT_Ngrok 服務啟動失敗（start failed），改用直接執行 ngrok.exe ...
 2026-12-21 11:40:03 [INFO] [修復] 等待 30 秒讓 Ngrok 隧道建立 ...
