@@ -1,16 +1,3 @@
-2026-12-24 14:25:13 [INFO] [NAS讀取] 環廠處11月月報_梅竹區20261126 (廖總版)V1.pptx (NAS勝)
-2026-12-24 14:25:18 [INFO] [Drive新增] 環廠處11月月報_梅竹區20261126 (廖總版)V1.pptx
-2026-12-24 14:25:18 [INFO] [NAS讀取] 自我評價雷達圖.xls (NAS勝)
-2026-12-24 14:25:20 [INFO] [Drive新增] 自我評價雷達圖.xls
-2026-12-24 14:25:20 [INFO] [NAS讀取] 2026年度工程師工作檢討(格式).pptx (NAS勝)
-2026-12-24 14:25:24 [INFO] [Drive新增] 2026年度工程師工作檢討(格式).pptx
-2026-12-24 14:25:24 [INFO] --- 增量同步完成，pageToken 已更新 ---
-2026-12-24 14:25:28 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-24 14:25:33 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-24 14:25:33 [INFO] ====== GDriveSync 結束 ======
-
-2026-12-24 14:35:02 [INFO] ====== GDriveSync 啟動 ======
-2026-12-24 14:35:02 [INFO] 資料庫初始化完成
 2026-12-24 14:35:03 [INFO] Token refresh 成功
 2026-12-24 14:35:03 [INFO] file_cache is only supported with oauth2client<4.0.0
 2026-12-24 14:35:03 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
@@ -1488,3 +1475,13 @@
 2026-12-25 14:25:02 [INFO] --- 開始增量同步 ---
 2026-12-25 14:25:14 [INFO] --- 增量同步完成，pageToken 已更新 ---
 2026-12-25 14:25:18 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-25 14:25:22 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
+2026-12-25 14:25:22 [INFO] ====== GDriveSync 結束 ======
+
+2026-12-25 14:35:02 [INFO] ====== GDriveSync 啟動 ======
+2026-12-25 14:35:02 [INFO] 資料庫初始化完成
+2026-12-25 14:35:03 [INFO] Token refresh 成功
+2026-12-25 14:35:03 [INFO] file_cache is only supported with oauth2client<4.0.0
+2026-12-25 14:35:03 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
+2026-12-25 14:35:03 [INFO] --- 開始增量同步 ---
+2026-12-25 14:35:15 [INFO] --- 增量同步完成，pageToken 已更新 ---
