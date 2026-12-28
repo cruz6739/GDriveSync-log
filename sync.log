@@ -1486,3 +1486,4 @@ error: failed to push some refs to 'https://github.com/cruz6739/GDriveSync-log'
 2026-12-28 09:05:21 [INFO] [下載更新] W52 EF週報_20261221_數位整合部1223(org).pptx (Drive勝)
 2026-12-28 09:05:22 [INFO] [NAS寫入] W52 EF週報_20261221_數位整合部1223(org).pptx
 2026-12-28 09:05:22 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-12-28 09:05:27 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
