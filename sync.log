@@ -1484,3 +1484,4 @@ error: failed to push some refs to 'https://github.com/cruz6739/GDriveSync-log'
 2026-12-28 08:55:40 [INFO] [刪除本地] 2026年度工程師工作檢討_林育平.pptx
 2026-12-28 08:55:41 [INFO] [Drive刪除] 2026年度工程師工作檢討_林育平.pptx
 2026-12-28 08:55:42 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-12-28 08:55:47 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
