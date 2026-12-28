@@ -1492,3 +1492,4 @@ error: failed to push some refs to 'https://github.com/cruz6739/GDriveSync-log'
 2026-12-28 09:35:19 [INFO] [下載更新] EF_MoM_1128-1227_H1-H3.pptx (Drive勝)
 2026-12-28 09:35:19 [ERROR] [錯誤] 處理 EF_MoM_1128-1227_H1-H3.pptx：[WinError 32] 程序無法存取檔案，因為檔案正由另一個程序使用。
 2026-12-28 09:35:19 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-12-28 09:35:24 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
