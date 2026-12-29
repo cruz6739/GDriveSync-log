@@ -1519,3 +1519,4 @@
 2026-12-29 12:05:23 [INFO] [刪除本地] EFCDP資料填寫表_YM1.xlsx
 2026-12-29 12:05:24 [INFO] [Drive刪除] EFCDP資料填寫表_YM1.xlsx
 2026-12-29 12:05:24 [INFO] --- 增量同步完成，pageToken 已更新 ---
+2026-12-29 12:05:29 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
