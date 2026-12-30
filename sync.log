@@ -1,27 +1,3 @@
-2026-12-29 11:35:03 [INFO] Token refresh 成功
-2026-12-29 11:35:03 [INFO] file_cache is only supported with oauth2client<4.0.0
-2026-12-29 11:35:03 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
-2026-12-29 11:35:03 [INFO] --- 開始增量同步 ---
-2026-12-29 11:35:13 [INFO] [NAS讀取] EFCDP資料填寫表_HK1.xlsx (NAS勝)
-2026-12-29 11:35:17 [INFO] [Drive新增] EFCDP資料填寫表_HK1.xlsx
-2026-12-29 11:35:17 [INFO] [NAS讀取] EFCDP資料填寫表_HF.xlsx (NAS勝)
-2026-12-29 11:35:20 [INFO] [Drive新增] EFCDP資料填寫表_HF.xlsx
-2026-12-29 11:35:20 [INFO] [NAS讀取] EFCDP資料填寫表_SN.xlsx (NAS勝)
-2026-12-29 11:35:24 [INFO] [Drive新增] EFCDP資料填寫表_SN.xlsx
-2026-12-29 11:35:24 [INFO] [NAS讀取] EFCDP資料填寫表_YM1.xlsx (NAS勝)
-2026-12-29 11:35:26 [INFO] [Drive新增] EFCDP資料填寫表_YM1.xlsx
-2026-12-29 11:35:27 [INFO] [NAS讀取] EFCDP資料填寫表_空白共用版.xlsx (NAS勝)
-2026-12-29 11:35:30 [INFO] [Drive新增] EFCDP資料填寫表_空白共用版.xlsx
-2026-12-29 11:35:30 [INFO] --- 增量同步完成，pageToken 已更新 ---
-2026-12-29 11:35:34 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-29 11:35:39 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
-2026-12-29 11:35:39 [INFO] ====== GDriveSync 結束 ======
-
-2026-12-29 11:45:02 [INFO] ====== GDriveSync 啟動 ======
-2026-12-29 11:45:02 [INFO] 資料庫初始化完成
-2026-12-29 11:45:02 [INFO] file_cache is only supported with oauth2client<4.0.0
-2026-12-29 11:45:02 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
-2026-12-29 11:45:02 [INFO] --- 開始增量同步 ---
 2026-12-29 11:45:17 [INFO] [下載更新] EFCDP資料填寫表_SN.xlsx (Drive勝)
 2026-12-29 11:45:17 [INFO] [NAS寫入] EFCDP資料填寫表_SN.xlsx
 2026-12-29 11:45:20 [INFO] [下載更新] EFCDP資料填寫表_HK1.xlsx (Drive勝)
@@ -1513,3 +1489,11 @@
 2026-12-30 11:35:24 [INFO] [GitHub] sync logs pushed to https://github.com/cruz6739/GDriveSync-log
 2026-12-30 11:35:24 [INFO] ====== GDriveSync 結束 ======
 
+2026-12-30 11:45:03 [INFO] ====== GDriveSync 啟動 ======
+2026-12-30 11:45:03 [INFO] 資料庫初始化完成
+2026-12-30 11:45:03 [INFO] file_cache is only supported with oauth2client<4.0.0
+2026-12-30 11:45:03 [INFO] [NAS] 連線正常：\\192.168.120.31\RawDataAI\YP\YPjob
+2026-12-30 11:45:03 [INFO] --- 開始增量同步 ---
+2026-12-30 11:45:14 [INFO] [NAS讀取] 環保廠務處技委會啟動報告V1_數位整合1229_v2.pptx (NAS勝)
+2026-12-30 11:45:18 [INFO] [Drive新增] 環保廠務處技委會啟動報告V1_數位整合1229_v2.pptx
+2026-12-30 11:45:18 [INFO] --- 增量同步完成，pageToken 已更新 ---
