@@ -452,3 +452,7 @@
 2026-12-31 13:35:12 [WARNING]           +--> 確定異常！細節: Port 5000 連線被拒，syngaction02.py 可能已停止
 2026-12-31 13:35:16 [WARNING]   [巡檢] SYNGBOT Admin Server (Port 5600) 偵測到異常 (嘗試 1/3): Port 5600 無回應：<urlopen error [WinError 10061] 無法連線，因為目標電腦拒絕連線。>
 2026-12-31 13:35:25 [WARNING]   [巡檢] SYNGBOT Admin Server (Port 5600) 偵測到異常 (嘗試 2/3): Port 5600 無回應：<urlopen error [WinError 10061] 無法連線，因為目標電腦拒絕連線。>
+2026-12-31 13:35:34 [WARNING]   [巡檢] SYNGBOT Admin Server (Port 5600) 偵測到異常 (嘗試 3/3): Port 5600 無回應：<urlopen error [WinError 10061] 無法連線，因為目標電腦拒絕連線。>
+2026-12-31 13:35:34 [INFO]   [!!]  SYNGBOT Admin Server (Port 5600)
+2026-12-31 13:35:34 [WARNING]           +--> 確定異常！細節: Port 5600 無回應：<urlopen error [WinError 10061] 無法連線，因為目標電腦拒絕連線。>
+2026-12-31 13:35:34 [WARNING]   [巡檢] SYNGBOT Ngrok 外網隧道 偵測到異常 (嘗試 1/3): Ngrok /webhook 無法驗證：HTTP 502
