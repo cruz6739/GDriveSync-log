@@ -456,3 +456,38 @@
 2026-12-31 13:35:34 [INFO]   [!!]  SYNGBOT Admin Server (Port 5600)
 2026-12-31 13:35:34 [WARNING]           +--> 確定異常！細節: Port 5600 無回應：<urlopen error [WinError 10061] 無法連線，因為目標電腦拒絕連線。>
 2026-12-31 13:35:34 [WARNING]   [巡檢] SYNGBOT Ngrok 外網隧道 偵測到異常 (嘗試 1/3): Ngrok /webhook 無法驗證：HTTP 502
+2026-12-31 13:35:40 [WARNING]   [巡檢] SYNGBOT Ngrok 外網隧道 偵測到異常 (嘗試 2/3): Ngrok /webhook 無法驗證：HTTP 502
+2026-12-31 13:35:45 [WARNING]   [巡檢] SYNGBOT Ngrok 外網隧道 偵測到異常 (嘗試 3/3): Ngrok /webhook 無法驗證：HTTP 502
+2026-12-31 13:35:45 [INFO]   [!!]  SYNGBOT Ngrok 外網隧道
+2026-12-31 13:35:45 [WARNING]           +--> 確定異常！細節: Ngrok /webhook 無法驗證：HTTP 502
+2026-12-31 13:35:50 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (EFplantCloudflareService) 偵測到異常 (嘗試 1/3): EFplantCloudflareService 狀態為 STOPPED
+2026-12-31 13:35:58 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (EFplantCloudflareService) 偵測到異常 (嘗試 2/3): EFplantCloudflareService 狀態為 STOPPED
+2026-12-31 13:36:05 [WARNING]   [巡檢] EFplant-Cloudflare 更新服務 (EFplantCloudflareService) 偵測到異常 (嘗試 3/3): EFplantCloudflareService 狀態為 STOPPED
+2026-12-31 13:36:05 [INFO]   [!!]  EFplant-Cloudflare 更新服務 (EFplantCloudflareService)
+2026-12-31 13:36:05 [WARNING]           +--> 確定異常！細節: EFplantCloudflareService 狀態為 STOPPED
+2026-12-31 13:36:07 [INFO]   [OK]  EFplant-Cloudflare 管理週報
+2026-12-31 13:36:07 [INFO]   [OK]  EFplant 內網入口 (EFplantOA_API)
+2026-12-31 13:36:07 [INFO]   [OK]  EFplant OA 入口 (EFplantOA_Dedicated_API)
+2026-12-31 13:36:07 [INFO]   [OK]  EFCDP 平台 (EFCDP_API)
+2026-12-31 13:36:07 [INFO]   [OK]  GDriveSync 同步排程
+2026-12-31 13:36:07 [INFO] 
+2026-12-31 13:36:07 [INFO]   [修復] 偵測到 4 項服務異常，開始自動修復流程...
+2026-12-31 13:36:07 [INFO] ────────────────────────────────────────────────────────────
+2026-12-31 13:36:07 [INFO]   [修復] 處理：SYNGBOT ALM_BOT (Port 5000)
+2026-12-31 13:36:07 [INFO] [修復] SYNGBOT ALM_BOT：嘗試以 myenv Python 背景啟動 syngaction02.py ...
+2026-12-31 13:36:12 [INFO] [修復] 終止舊有 ALM_BOT 進程 (PID: 4244)...
+2026-12-31 13:36:27 [INFO]   [修復] ✓ 成功：syngaction02.py 已重新啟動，Port 5000 恢復監聽
+2026-12-31 13:36:27 [INFO]   [修復] 處理：SYNGBOT Admin Server (Port 5600)
+2026-12-31 13:36:27 [INFO] [修復] SYNGBOT Admin Server：嘗試 sc restart SYNGBOT_Admin ...
+2026-12-31 13:36:30 [WARNING]   [修復] ✗ 失敗：sc start SYNGBOT_Admin 失敗：sc start 失敗：rc=1069
+2026-12-31 13:36:30 [INFO]   [修復] 處理：SYNGBOT Ngrok 外網隧道
+2026-12-31 13:36:30 [INFO] [修復] SYNGBOT Ngrok：嘗試 sc restart SYNGBOT_Ngrok ...
+2026-12-31 13:36:34 [INFO] [修復] 等待 30 秒讓 Ngrok 隧道建立 ...
+2026-12-31 13:37:04 [WARNING]   [修復] ✗ 失敗：Ngrok 啟動後外網仍無回應：HTTP 502
+2026-12-31 13:37:04 [INFO]   [修復] 處理：EFplant-Cloudflare 更新服務 (EFplantCloudflareService)
+2026-12-31 13:37:08 [INFO]   [修復] ✓ 成功：EFplantCloudflareService 已執行，Port 47322 正常；health.json 於 6.1 分鐘前更新；R2 已驗證發布於 27.2 分鐘前；EFplant Cloudflare AutoUpdate 不存在；EFplant AutoUpdate 不存在
+2026-12-31 13:37:08 [INFO] ────────────────────────────────────────────────────────────
+2026-12-31 13:37:08 [INFO] 
+2026-12-31 13:37:09 [INFO] [LINE] 通知已成功發送。
+2026-12-31 13:37:09 [INFO] 本輪巡檢完成：7/9 項正常（自動修復：2 項），下次巡檢：14:37:09
+2026-12-31 13:37:09 [INFO] 
